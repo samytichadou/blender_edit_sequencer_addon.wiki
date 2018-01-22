@@ -31,6 +31,8 @@ and the roadmap :
 - extension of In Out points on timeline : use in out points on timeline to cut an entire part of your edit for example, and so much more
 - multi threaded export : based on existing solution, triggered blender instances to render part of the video, and a ffmpeg command to stitch all parts together. Export operator would also be a common export helper window, without the hustle of changing options through render properties (change of screen UI...)
 - custom icons
+- bin backup : in the preferences addon, you can set a number of backup to keep per bins, the saving of one bin will keep old versions every time, until you reach this number
+- bin deleting : when deleting a bin, the external file will be copied to a specific folder in your project folder, keeping it in case this was a user error.
 
 And for the addon to work, you'll need ffmpeg package. Here's a [link to the download page](https://www.ffmpeg.org/download.html)
 
