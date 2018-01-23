@@ -33,6 +33,9 @@ and the roadmap :
 - extension of In Out points on timeline : use in out points on timeline to cut an entire part of your edit for example, and so much more
 - multi threaded export : based on existing solution, triggered blender instances to render part of the video, and a ffmpeg command to stitch all parts together. Export operator would also be a common export helper window, without the hustle of changing options through render properties (change of screen UI...)
 - custom icons
+- other miscellaneous "avid style" operators : replace operator to replace timeline clip with bin clip, "strong man" operator, to get rid of all in out clips on timeline, and "scissor" operator to get rid of in out clips, and fill the gaps, for example
+- Video Audio channels on off : to toggle what the overwrite and splice operator will put on the timeline
+- channel selections : for operators to be more precise
 
 
 And for the addon to work, you'll need ffmpeg package. Here's a [link to the download page](https://www.ffmpeg.org/download.html)
