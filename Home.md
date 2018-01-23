@@ -26,6 +26,7 @@ Here's the present functionnalities :
 - bin backup : in the preferences addon, you can set a number of backup to keep per bins, the saving of one bin will keep old versions every time, until you reach this number
 - bin deleting : when deleting a bin, the external file will be copied to a specific folder in your project folder, keeping it in case this was a user error.
 
+
 and the roadmap :
 - matchframe system : keep track of your clips from timeline, retrieve it in the bin with a single click
 - auto proxy system : i'm currently investigating for a proper format for proxy through ffmpeg command, and not really use it as a proxy, but as a real editing format (and keep it for exporting the final video, like dnxhd in avid). Importing a file into bin will triggered its automated conversion
@@ -36,7 +37,7 @@ and the roadmap :
 - other miscellaneous "avid style" operators : replace operator to replace timeline clip with bin clip, "strong man" operator, to get rid of all in out clips on timeline, and "scissor" operator to get rid of in out clips, and fill the gaps, for example
 - Video Audio channels on off : to toggle what the overwrite and splice operator will put on the timeline
 - channel selections : for operators to be more precise
-
+- user notion : to be aware of who's using a bin, post a comment... a custom user database would be created in the database folder, and the user could create as much user as he wants in it, accessible through all blender with same addon preferences (the database could be on a server)
 
 And for the addon to work, you'll need ffmpeg package. Here's a [link to the download page](https://www.ffmpeg.org/download.html)
 
