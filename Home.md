@@ -23,6 +23,8 @@ Here's the present functionnalities :
 - editing operators : the Overwrite and Insert operator (from the Avid Media Composer world) are working, you can with a single click (or shortcut) drag a file from bin to timeline in a precise way, using new In Out point on Timeline from the sequencer UI
 - sequencer UI : thanks to this UI, tracks are clearly identifiable on the timeline, you can rename it, and lock their sync, meaning the Insert operator will keep the existing clips on these tracks synced. There also an In Out points system to take advantage of editing operators
 - simple shortcut file : i added a few of these operators on a shortcut file (install it from user preference) to quickly use these additions in a comfortable way
+- bin backup : in the preferences addon, you can set a number of backup to keep per bins, the saving of one bin will keep old versions every time, until you reach this number
+- bin deleting : when deleting a bin, the external file will be copied to a specific folder in your project folder, keeping it in case this was a user error.
 
 and the roadmap :
 - matchframe system : keep track of your clips from timeline, retrieve it in the bin with a single click
@@ -31,8 +33,7 @@ and the roadmap :
 - extension of In Out points on timeline : use in out points on timeline to cut an entire part of your edit for example, and so much more
 - multi threaded export : based on existing solution, triggered blender instances to render part of the video, and a ffmpeg command to stitch all parts together. Export operator would also be a common export helper window, without the hustle of changing options through render properties (change of screen UI...)
 - custom icons
-- bin backup : in the preferences addon, you can set a number of backup to keep per bins, the saving of one bin will keep old versions every time, until you reach this number
-- bin deleting : when deleting a bin, the external file will be copied to a specific folder in your project folder, keeping it in case this was a user error.
+
 
 And for the addon to work, you'll need ffmpeg package. Here's a [link to the download page](https://www.ffmpeg.org/download.html)
 
